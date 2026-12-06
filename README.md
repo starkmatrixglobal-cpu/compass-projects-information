@@ -28,4 +28,4 @@ We would also like to extend our gratitude to ChatGPT for helping to improve thi
 
 ## License
 
-The OSS Compass Project Information repository is licensed under the GNU Affero General Public License v3.0. See the [LICENSE](LICENSE) file for more information.
+The OSS Compass Project Information repository is licensed under the GNU Affero General Public License v3.0. See the [LICENSE](LICENSE) file for more information. 
